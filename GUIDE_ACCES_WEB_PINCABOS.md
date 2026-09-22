@@ -1,12 +1,12 @@
 # Accès web distant PincabOS — Guide d'utilisation
 
-Ce guide accompagne `pincab_web_config.py`, le petit serveur qui permet de modifier
+Ce guide accompagne `pincab_web`, le petit serveur qui permet de modifier
 la configuration de votre cabinet depuis un navigateur, sur place ou à distance.
 
 ## 1. Premier lancement
 
-1. Placez `pincab_web_config.py` dans le dossier du cabinet, à côté de `pincab_setup.py`.
-2. Double-cliquez dessus (ou lancez `python pincab_web_config.py` depuis une console).
+1. Placez `pincab_web` dans le dossier du cabinet, à côté de `pincab_setup.py`.
+2. Double-cliquez dessus (ou lancez `pincab_web` depuis une console).
 3. Au tout premier lancement, une fenêtre de console vous demande de choisir :
    - un **identifiant** (pas d'espace, pas de `:`) ;
    - un **mot de passe** (8 caractères minimum, pas un mot de passe trop courant).
@@ -167,7 +167,7 @@ Déposez vos certificat et clé, nommés exactement :
 - `pincab_web_cert.pem`
 - `pincab_web_key.pem`
 
-à côté de `pincab_web_config.py`. Ils sont détectés automatiquement au prochain
+à côté de `pincab_web`. Ils sont détectés automatiquement au prochain
 démarrage — rien à modifier dans le script. Sans ces fichiers, le serveur continue
 en HTTP normalement.
 
@@ -180,7 +180,7 @@ identifiants.
 
 ## 9. Limites actuelles
 
-- Le cabinet doit être allumé et `pincab_web_config.py` lancé pour être joignable
+- Le cabinet doit être allumé et `pincab_web` lancé pour être joignable
   (voir 4.4) — il n'existe pas de copie de la configuration stockée ailleurs.
 - La page s'affiche dans la langue configurée sur le cabinet (menu déroulant en
   haut à droite pour changer l'affichage) ; certains libellés très spécifiques
